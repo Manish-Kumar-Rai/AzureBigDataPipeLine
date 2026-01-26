@@ -32,10 +32,10 @@ Usage
 -----
 
 1.  Clone the repository:
-
-`git clone <YOUR_GITHUB_LINK_HERE>
-cd <repo-folder>`
-
+```bash
+git clone <YOUR_GITHUB_LINK_HERE>
+cd <repo-folder>
+```
 1.  Explore the notebooks:
 
 -   **Cost_Benchmarking_Azure_Pipeline.Notebook/**: Benchmark and visualize cost savings.
