@@ -33,7 +33,7 @@ Usage
 
 1.  Clone the repository:
 ```bash
-git clone <YOUR_GITHUB_LINK_HERE>
+git clone https://github.com/Manish-Kumar-Rai/AzureBigDataPipeLine.git
 cd <repo-folder>
 ```
 1.  Explore the notebooks:
